@@ -60,10 +60,23 @@ export default function Bio() {
               <div className="text-2xl">💼</div>
               <h2 className="text-xl font-bold">Experience</h2>
             </div>
-            <div className="space-y-6">
+
+              <div className="space-y-6">
               <div>
                 <h3 className="font-semibold">Lecturer (Assistant Professor)</h3>
-                <p className="text-gray-500">Macquarie University • Mar 2024 — Now</p>
+                <p className="text-gray-500">University of New South Wales • Dez 2025 — Now</p>
+                <p className="mt-2">Responsible for researching and teaching multiplatform journalism, focusing on data-driven storytelling, media technology and innovation. Developed and delivered courses integrating theoretical frameworks with practical skills, preparing students for the evolving media landscape.</p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold">AI Mentor (Consultant)</h3>
+                <p className="text-gray-500">Other Labs/Google • Sep 2025 — Apr 2026</p>
+                <p className="mt-2">Responsible for mentoring Australian media organizations in the deployment of Generative AI tools in their newsrooms. Guiding companies such as Times News Group, Central App, and Squiz in adopting AI to improve storytelling, optimize workflows, and enhance audience engagement.</p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold">Lecturer (Assistant Professor)</h3>
+                <p className="text-gray-500">Macquarie University • Mar 2024 — Dec 2025</p>
                 <p className="mt-2">Responsible for researching and teaching multiplatform journalism, focusing on data-driven storytelling, media technology and innovation. Developed and delivered courses integrating theoretical frameworks with practical skills, preparing students for the evolving media landscape.</p>
               </div>
 
