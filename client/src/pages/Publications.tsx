@@ -4,7 +4,7 @@ import PublicationCard from "@/components/PublicationCard";
 const publications = [
   {
     title: "Example Publication Title 1",
-    authors: "Santos, M. F. L., et al.",
+    authors: "de-Lima-Santos, M.-F., et al.",
     journal: "Digital Journalism",
     year: 2023,
     doi: "https://doi.org/10.1000/example1",
@@ -13,7 +13,7 @@ const publications = [
   },
   {
     title: "Example Publication Title 2",
-    authors: "Santos, M. F. L., et al.",
+    authors: "de-Lima-Santos, M.-F., et al.",
     journal: "Journalism Studies",
     year: 2022,
     doi: "https://doi.org/10.1000/example2",
