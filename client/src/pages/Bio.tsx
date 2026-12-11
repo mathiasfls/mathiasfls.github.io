@@ -92,9 +92,9 @@ export default function Bio() {
 
               <div>
                 <h3 className="font-semibold">AI Mentor (Consultant)</h3>
-                <p className="text-gray-500">Google (Bastion) • Sep 2026 — Now</p>
+                <p className="text-gray-500">Google (Bastion/Other Labs) • Sep 2026 — Now</p>
                 <p className="text-gray-500">Previously: Google (Bastion/Other Labs) • Sep 2024 — Mar 2025 and Sep 2025 — Apr 2026</p>
-                <p className="mt-2">Mentoring Australian media organizations in integrating Generative AI tools into newsroom operations, having delivered tailored guidance to Private Media, North East Media, Gazette News, Central App, and Times News Group. Helping outlets enhance storytelling, streamline workflows, and boost audience engagement.</p>
+                <p className="mt-2">Mentoring media organizations across the Pacific, such as Fijivillage, Fiji TV, and Island Sun, in integrating Generative AI tools into newsroom operations, after guiding Australian outlets Private Media, North East Media, Gazette News, Central App, and Times News Group. Helping newsrooms enhance storytelling, streamline workflows, and boost audience engagement.</p>
               </div>
 
               <div>
