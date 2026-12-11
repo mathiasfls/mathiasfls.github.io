@@ -24,7 +24,7 @@ const services = [
 ];
 
 const achievements = [
-  "Currently mentoring Australian media organizations in Generative AI adoption for Google (Bastion), after guiding Private Media, North East Media, Gazette News, Central App, and Times News Group",
+  "Currently mentoring media organizations across the Pacific, such as Fijivillage, Fiji TV, and Island Sun, in Generative AI adoption for Google (Bastion/Other Labs), after guiding Private Media, North East Media, Gazette News, Central App, and Times News Group",
   "Tech Lead/Innovations Manager for Amazon Underworld, the cross-border investigation awarded by WAN-IFRA, Gabo Award, ONA, and others",
   "Led the PlenaMata project, which provides deforestation data on Amazon, a partnership of Natura and MapBiomas",
   "Developed an innovative WhatsApp-based LLM solution for InfoAmazonia's audience engagement",
