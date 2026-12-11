@@ -10,9 +10,9 @@ export const FORMSPREE_ENDPOINT = "https://formspree.io/f/xzzdjwyv";
 
 export const PROFILE = {
   name: "Dr. Mathias Felipe de Lima Santos",
-  title: "Associate Professor/Researcher",
+  title: "Associate Professor, Nebrija University (Spain)",
   positions: [
-    "Nebrija University (Spain) • University of New South Wales (Australia)",
+    "Lecturer, University of New South Wales (UNSW, Australia)",
     "Technology • Media • Journalism • Media Management"
   ],
   shortBio: "Scholar and practitioner specializing in the intersection of media, technology, and society",
