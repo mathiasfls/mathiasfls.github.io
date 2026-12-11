@@ -22,7 +22,7 @@ export const PROFILE = {
     "He has been recognized by The Australian as one of the \"Great Eight\" young rising stars of Australian research and by the Australian Academy of the Humanities as a leading early- to mid-career researcher in Cultural and Communication Studies. He is Co-PI of MAP, a Volkswagen Foundation-funded project on far-right instrumentalization of history, and leads research projects across the Global South examining the influence of AI and digital platforms on media.",
     "He has consistently bridged the gap between academia and real-world impact, with his research on COVID-19 disinformation cited by policymakers and organizations. He has developed projects with media outlets such as Al Jazeera, BBC, La Nación, and ProPublica, and served as Tech Lead for the award-winning Amazon Underworld investigation. He is an Associate Editor of Journalism Practice, serves on the editorial boards of Digital Journalism and Emerging Media, and is Secretary (2025–2027) of the International Communication Association's Journalism Studies Division."
   ],
-  email: "mathias.felipe@unifesp.br",
+  email: "me@mathiasfelipe.com",
   office: {
     name: "Nebrija University — Madrid, Spain",
     institution: "University of New South Wales (UNSW) — Sydney, Australia",
