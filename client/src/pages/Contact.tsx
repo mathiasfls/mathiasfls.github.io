@@ -150,7 +150,7 @@ export default function Contact() {
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-[#4F46E5] mt-1" />
                 <div>
-                  <h3 className="font-medium mb-1">Office</h3>
+                  <h3 className="font-medium mb-1">Affiliations</h3>
                   <div className="text-gray-600">
                     <p>{PROFILE.office.name}</p>
                     <p>{PROFILE.office.institution}</p>

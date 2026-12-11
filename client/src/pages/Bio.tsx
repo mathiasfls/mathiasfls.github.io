@@ -14,7 +14,7 @@ export default function Bio() {
 
         <p className="text-gray-600 mb-6">
           A researcher, journalist, and computer scientist specializing in the intersection of journalism,
-          technology, and society. Over 10 years of experience in research, project management, consulting,
+          technology, and society. Over 15 years of experience in research, project management, consulting,
           and journalism across various domains including digital journalism, data journalism, and media
           management.
         </p>
@@ -54,6 +54,22 @@ export default function Bio() {
           </CardContent>
         </Card>
 
+        <Card className="mb-8">
+          <CardContent className="pt-6">
+            <div className="flex items-center gap-2 mb-6">
+              <div className="text-2xl">🌐</div>
+              <h2 className="text-xl font-bold">Languages</h2>
+            </div>
+            <ul className="grid sm:grid-cols-2 gap-2 text-gray-600">
+              <li>Portuguese — Mother tongue</li>
+              <li>English — C2</li>
+              <li>Spanish — C2</li>
+              <li>Italian — A2</li>
+              <li>Czech — A1</li>
+            </ul>
+          </CardContent>
+        </Card>
+
         <Card>
           <CardContent className="pt-6">
             <div className="flex items-center gap-2 mb-6">
@@ -63,51 +79,63 @@ export default function Bio() {
 
               <div className="space-y-6">
               <div>
-                <h3 className="font-semibold">Lecturer (Assistant Professor)</h3>
-                <p className="text-gray-500">University of New South Wales • Dez 2025 — Now</p>
-                <p className="mt-2">Responsible for researching and teaching multiplatform journalism, focusing on data-driven storytelling, media technology and innovation. Developed and delivered courses integrating theoretical frameworks with practical skills, preparing students for the evolving media landscape.</p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold">AI Mentor (Consultant)</h3>
-                <p className="text-gray-500">Other Labs/Google • Sep 2025 — Apr 2026</p>
-                <p className="mt-2">Responsible for mentoring Australian media organizations in the deployment of Generative AI tools in their newsrooms. Guiding companies such as Times News Group, Central App, and Squiz in adopting AI to improve storytelling, optimize workflows, and enhance audience engagement.</p>
+                <h3 className="font-semibold">Associate Professor</h3>
+                <p className="text-gray-500">Nebrija University — Spain • Sep 2026 — Now</p>
+                <p className="mt-2">Leading interdisciplinary research projects in media and technology, including the Spanish component of the Volkswagen Foundation-funded MAP project. Developing new research collaborations and funding opportunities in Spain and internationally.</p>
               </div>
 
               <div>
                 <h3 className="font-semibold">Lecturer (Assistant Professor)</h3>
-                <p className="text-gray-500">Macquarie University • Mar 2024 — Dec 2025</p>
-                <p className="mt-2">Responsible for researching and teaching multiplatform journalism, focusing on data-driven storytelling, media technology and innovation. Developed and delivered courses integrating theoretical frameworks with practical skills, preparing students for the evolving media landscape.</p>
+                <p className="text-gray-500">University of New South Wales (UNSW) — Australia • Dec 2025 — Now</p>
+                <p className="mt-2">Engaging in interdisciplinary research projects and fostering industry partnerships in Australia and overseas. Responsible for researching and teaching communications and journalism, focusing on AI, media technology and innovation.</p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold">Tech Lead/Innovations Manager</h3>
+                <p className="text-gray-500">Amazon Underworld • Jul 2024 — Jul 2026</p>
+                <p className="mt-2">Responsible for news product development and technological innovations, helping the editorial team to enhance storytelling, streamline workflows, and increase audiences.</p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold">Distinguished Researcher</h3>
+                <p className="text-gray-500">Pompeu Fabra University — Spain • Nov 2024 — Oct 2025</p>
+                <p className="mt-2">Research on the intersection of AI and media, examining how AI technologies are transforming communication practices, media production, and journalistic workflows, including the ethical, legal, and societal implications of integrating AI into media contexts.</p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold">Lecturer (Assistant Professor)</h3>
+                <p className="text-gray-500">Macquarie University — Australia • Mar 2024 — Dec 2025</p>
+                <p className="mt-2">Responsible for researching and teaching multiplatform journalism, focusing on data-driven storytelling, media technology and innovation. Engaging in interdisciplinary research and fostering industry partnerships.</p>
               </div>
 
               <div>
                 <h3 className="font-semibold">AI Mentor (Consultant)</h3>
-                <p className="text-gray-500">Bastion/Google • Sep 2024 — Feb 2025</p>
-                <p className="mt-2">Responsible for mentoring Australian media organizations in the deployment of Generative AI tools in their newsrooms. Guiding companies such as Private Media, Australian Chinese News, North East Media, and Gazette News in adopting AI to improve storytelling, optimize workflows, and enhance audience engagement.</p>
+                <p className="text-gray-500">Google (Bastion/Other Labs) • Sep 2024 — Mar 2025 and Sep 2025 — Apr 2026</p>
+                <p className="mt-2">Led the mentorship of Australian media organizations in integrating Generative AI tools into newsroom operations, delivering tailored guidance to Private Media, North East Media, Gazette News, Central App, and Times News Group. Assisted these outlets to enhance storytelling, streamline workflows, and boost audience engagement.</p>
               </div>
 
               <div>
                 <h3 className="font-semibold">Senior Researcher (Consultant)</h3>
                 <p className="text-gray-500">International Center for Journalists (ICFJ) • Jan 2024 — Mar 2024</p>
-                <p className="mt-2">Leading a research project on Brazilian news outlets' responses to disinformation and contributing to the trailblazing ICFJ Online Violence Project which is developing policies and tools to combat gender-based abuse toward journalists.</p>
+                <p className="mt-2">Led a research project examining disinformation in Brazil and Georgia, contributing to an international study on news organizations' disinformation strategies. Contributed to the ICFJ Online Violence Project, providing key inputs on tools and data collection to combat gender-based abuse against journalists.</p>
               </div>
 
               <div>
                 <h3 className="font-semibold">Postdoctoral Researcher</h3>
                 <p className="text-gray-500">University of Amsterdam — Netherlands • Sep 2022 — Mar 2024</p>
-                <p className="mt-2">Conducting research on Responsible AI as part of the broader Humane (AI) project. Host of the Humane Conversations. Contributing to events, research meetings, and guest-lectures. Collaborating with the Horizon Europe project AI4Media.</p>
+                <p className="mt-2">Conducted research on Responsible AI within the Human(e) AI and Horizon Europe AI4Media projects. Organized events, led meetings, and delivered lectures. Hosted Human(e) Conversations, fostering interdisciplinary dialogue. Collaborated with industry partners like RAI and Barcelona Supercomputing Center (BSC).</p>
               </div>
 
               <div>
                 <h3 className="font-semibold">Research Associate</h3>
                 <p className="text-gray-500">Federal University of São Paulo — Brazil • Jan 2022 — Now</p>
-                <p className="mt-2">Co-founder of the Digital Media and Society Observatory (DMSO), a research and education hub tasked with tackling online harm and information disorder. Delivering theoretical and practical insights through studies, talks, and media interviews.</p>
+                <p className="mt-2">Co-founder of the Digital Media and Society Observatory (DMSO), a research and education hub tasked with tackling online harm and information disorder. Delivering theoretical and practical insights through studies, talks, and media interviews (pro bono).</p>
               </div>
 
               <div>
-                <h3 className="font-semibold">Project Manager/Tech Lead</h3>
-                <p className="text-gray-500">InfoAmazonia — Brazil • Jun 2021 — Sep 2023</p>
-                <p className="mt-2">Managing data-driven and web projects for InfoAmazonia and its partners, PlenaMata and Amazon Underworld. PlenaMata is celebrated for combating deforestation and receiving two awards for its innovation.</p>
+                <h3 className="font-semibold">Project Coordinator/Manager</h3>
+                <p className="text-gray-500">InfoAmazonia — Brazil • Jun 2021 — Nov 2025</p>
+                <p className="mt-2">Led the development and strategic planning of award-winning data-driven and web projects for InfoAmazonia and its partners, including PlenaMata, acclaimed for its impact in combating deforestation and recipient of two major environmental journalism awards. Directed technical execution for Amazon Underworld, a cross-border investigative initiative that unveiled criminal networks in the Amazon and was recognized internationally for its journalistic excellence.</p>
               </div>
 
               <div>
@@ -123,14 +151,14 @@ export default function Bio() {
               </div>
 
               <div>
-                <h3 className="font-semibold">Researcher – Data Journalism</h3>
+                <h3 className="font-semibold">Researcher – Data Journalism, Business Models and Collaboration</h3>
                 <p className="text-gray-500">JOLT/University of Navarra — Spain • Dec 2018 — Jan 2022</p>
                 <p className="mt-2">Exploring digital technology's potential for journalism, providing theoretical insights, technical innovations, and best practices through collaborative projects with industry partners to enhance the news landscape.</p>
               </div>
 
               <div>
                 <h3 className="font-semibold">Disinformation Researcher/Consultant</h3>
-                <p className="text-gray-500">Avaaz — USA • Aug 2018 — Nov 2018/Sep 2020 — Mar 2021</p>
+                <p className="text-gray-500">Avaaz — USA • Aug 2018 — Nov 2018 and Sep 2020 — Mar 2021</p>
                 <p className="mt-2">Supporting the team in research related to information disorder in Brazil. Analyzing methodologies and data from Twitter and Facebook content. Monitoring events and identifying opportunities for campaigns to protect Brazil from mis-/disinformation.</p>
               </div>
 

@@ -24,7 +24,8 @@ const services = [
 ];
 
 const achievements = [
-  "Mentored Australian media organizations in AI adoption through Google News Initiative Generative AI project",
+  "Mentored Australian media organizations (Private Media, North East Media, Gazette News, Central App, Times News Group) in Generative AI adoption for Google",
+  "Tech Lead/Innovations Manager for Amazon Underworld, the cross-border investigation awarded by WAN-IFRA, Gabo Award, ONA, and others",
   "Led the PlenaMata project, which provides deforestation data on Amazon, a partnership of Natura and MapBiomas",
   "Developed an innovative WhatsApp-based LLM solution for InfoAmazonia's audience engagement",
   "Led one of the first projects using computer vision for environmental reporting at La Nación (Argentina), driving their AI implementation",
@@ -61,7 +62,7 @@ export default function Consulting() {
           <CardContent className="pt-6">
             <h2 className="text-2xl font-bold mb-4">Why Work With Me?</h2>
             <p className="text-muted-foreground mb-4">
-              As a versatile professional with over a decade of experience spanning technology, journalism, research, and project management, I bring a unique perspective to every engagement. My work at prestigious institutions and organizations worldwide has equipped me with the expertise to tackle complex challenges in the modern media landscape.
+              As a versatile professional with over 15 years of experience spanning technology, journalism, research, and project management, I bring a unique perspective to every engagement. My work at prestigious institutions and organizations worldwide has equipped me with the expertise to tackle complex challenges in the modern media landscape.
             </p>
             <div className="grid md:grid-cols-2 gap-4 mt-6">
               {achievements.map((achievement, index) => (
@@ -120,6 +121,10 @@ export default function Consulting() {
                 "Internews",
                 "Natura",
                 "RAI",
+                "Amazon Underworld",
+                "Barcelona Supercomputing Center",
+                "Al Jazeera",
+                "ProPublica",
               ].map((company, index) => (
                 <div
                   key={index}

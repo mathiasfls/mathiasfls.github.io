@@ -7,21 +7,24 @@ interface PublicationCardProps {
   authors: string;
   journal: string;
   year: number;
-  doi: string;
+  doi?: string;
   scopusRank?: string;
   description?: string;
   editors?: string;
   pages?: string;
+  links?: { label: string; url: string }[];
+}
+
+function escapeHtml(text: string) {
+  return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
 function formatAuthors(authors: string) {
-  // Split by comma and wrap "de-Lima-Santos, M.F." in span with font-bold class
-  return authors.split(', ').map(author => {
-    if (author.trim() === "de-Lima-Santos, M.F.") {
-      return `<span class="font-bold">${author}</span>`;
-    }
-    return author;
-  }).join(', ');
+  // Highlight the site owner's name ("de-Lima-Santos, M.F." or "de-Lima-Santos, M.-F.")
+  return escapeHtml(authors).replace(
+    /de-Lima-Santos, M\.-?F\.?/g,
+    (match) => `<span class="font-bold">${match}</span>`
+  );
 }
 
 export default function PublicationCard({
@@ -34,6 +37,7 @@ export default function PublicationCard({
   description,
   editors,
   pages,
+  links,
 }: PublicationCardProps) {
   return (
     <Card className="hover:shadow-lg transition-shadow">
@@ -59,7 +63,23 @@ export default function PublicationCard({
             {description && (
               <p className="text-sm text-gray-600 mt-2">{description}</p>
             )}
+            {links && links.length > 0 && (
+              <div className="flex gap-4 flex-wrap text-sm">
+                {links.map((link) => (
+                  <a
+                    key={link.url}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline"
+                  >
+                    {link.label}
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
+          {doi && (
           <a
             href={doi}
             target="_blank"
@@ -69,6 +89,7 @@ export default function PublicationCard({
             <span className="text-sm">View Publication</span>
             <ExternalLink className="h-4 w-4" />
           </a>
+          )}
         </div>
       </CardContent>
     </Card>

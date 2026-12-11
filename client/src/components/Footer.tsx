@@ -11,7 +11,11 @@ export default function Footer() {
           <div className="flex flex-col items-center gap-4 md:flex-row md:gap-8 text-gray-500">
             <div className="flex items-center gap-2">
               <span className="text-xl">🎓</span>
-              <span>Macquarie University</span>
+              <span>Nebrija University</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-xl">🎓</span>
+              <span>University of New South Wales (UNSW)</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-xl">🏛️</span>
@@ -19,7 +23,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-sm text-gray-500">
-            © 2025 Dr. Mathias Felipe de Lima Santos. All rights reserved.
+            © 2026 Dr. Mathias Felipe de Lima Santos. All rights reserved.
           </div>
         </div>
       </div>

@@ -13,6 +13,25 @@ interface MediaAppearance {
 
 const mediaAppearances: MediaAppearance[] = [
   {
+    title: "AI in Media",
+    outlet: "SBS Radio (Australia)",
+    date: "2026",
+    description: "Media interview on artificial intelligence in the media industry",
+  },
+  {
+    title: "AI in Media",
+    outlet: "Radio 2SER (Australia)",
+    date: "2025",
+    description: "Media interview on artificial intelligence in the media industry",
+  },
+  {
+    title: "Amazon Underworld",
+    outlet: "Radio 2SER (Australia)",
+    date: "2025",
+    description: "Media interview about the Amazon Underworld investigation",
+    url: "https://2ser.com/amazon-underworld/",
+  },
+  {
     title: "Rising stars: Ten humanities EMCRs shaping the future",
     outlet: "The Australian Academy of the Humanities",
     date: "2024",
@@ -25,11 +44,10 @@ const mediaAppearances: MediaAppearance[] = [
     url: "https://www.theaustralian.com.au/special-reports/research-magazine/these-eight-young-rising-stars-are-poised-to-make-their-mark/news-story/951a88d53913fe1476a107306e4915c4",
   },
   {
-    title: "Amazon Underworld",
-    outlet: "Radio 2SER",
+    title: "Journalism at sport",
+    outlet: "Radio 2SER (Australia)",
     date: "2024",
-    description: "Media Interview about Amazon Underworld investigation",
-    url: "https://2ser.com/amazon-underworld/",
+    description: "Media interview on sports journalism",
   },
   {
     title: "Google's support for news media in Latin America may lead to dependency",
