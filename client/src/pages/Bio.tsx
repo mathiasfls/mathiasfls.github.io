@@ -91,6 +91,13 @@ export default function Bio() {
               </div>
 
               <div>
+                <h3 className="font-semibold">AI Mentor (Consultant)</h3>
+                <p className="text-gray-500">Google (Bastion) • Sep 2026 — Now</p>
+                <p className="text-gray-500">Previously: Google (Bastion/Other Labs) • Sep 2024 — Mar 2025 and Sep 2025 — Apr 2026</p>
+                <p className="mt-2">Mentoring Australian media organizations in integrating Generative AI tools into newsroom operations, having delivered tailored guidance to Private Media, North East Media, Gazette News, Central App, and Times News Group. Helping outlets enhance storytelling, streamline workflows, and boost audience engagement.</p>
+              </div>
+
+              <div>
                 <h3 className="font-semibold">Tech Lead/Innovations Manager</h3>
                 <p className="text-gray-500">Amazon Underworld • Jul 2024 — Jul 2026</p>
                 <p className="mt-2">Responsible for news product development and technological innovations, helping the editorial team to enhance storytelling, streamline workflows, and increase audiences.</p>
@@ -106,12 +113,6 @@ export default function Bio() {
                 <h3 className="font-semibold">Lecturer (Assistant Professor)</h3>
                 <p className="text-gray-500">Macquarie University — Australia • Mar 2024 — Dec 2025</p>
                 <p className="mt-2">Responsible for researching and teaching multiplatform journalism, focusing on data-driven storytelling, media technology and innovation. Engaging in interdisciplinary research and fostering industry partnerships.</p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold">AI Mentor (Consultant)</h3>
-                <p className="text-gray-500">Google (Bastion/Other Labs) • Sep 2024 — Mar 2025 and Sep 2025 — Apr 2026</p>
-                <p className="mt-2">Led the mentorship of Australian media organizations in integrating Generative AI tools into newsroom operations, delivering tailored guidance to Private Media, North East Media, Gazette News, Central App, and Times News Group. Assisted these outlets to enhance storytelling, streamline workflows, and boost audience engagement.</p>
               </div>
 
               <div>
