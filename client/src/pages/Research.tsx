@@ -435,6 +435,7 @@ const bookChapters = [
     authors: "de-Lima-Santos, M.F.",
     journal: "The Handbook of Artificial Intelligence and Journalism (John Wiley & Sons)",
     year: 2025,
+    doi: "https://doi.org/10.1002/9781394250424.ch8",
     editors: "A. Sarısakaloğlu & M. Löffelholz",
   },
   {
