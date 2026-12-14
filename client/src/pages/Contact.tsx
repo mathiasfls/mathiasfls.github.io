@@ -19,9 +19,9 @@ import { FORMSPREE_ENDPOINT, PROFILE } from "@/lib/constants";
 import { Mail, MapPin, Send } from "lucide-react";
 
 const formSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters"),
-  email: z.string().email("Invalid email address"),
-  message: z.string().min(10, "Message must be at least 10 characters"),
+  name: z.string({ error: "Required" }).min(2, "Name must be at least 2 characters"),
+  email: z.email({ error: "Invalid email address" }),
+  message: z.string({ error: "Required" }).min(10, "Message must be at least 10 characters"),
 });
 
 type FormData = z.infer<typeof formSchema>;
@@ -30,6 +30,7 @@ export default function Contact() {
   const { toast } = useToast();
   const form = useForm<FormData>({
     resolver: zodResolver(formSchema),
+    defaultValues: { name: "", email: "", message: "" },
   });
 
   async function onSubmit(data: FormData) {
