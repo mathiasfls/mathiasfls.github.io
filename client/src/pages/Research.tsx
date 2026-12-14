@@ -378,22 +378,26 @@ const books = [
     description: "Book under contract",
   },
   {
-    title: "Sustainable Journalism in the Global South (TBC)",
+    title: "Sustainable Journalism: Reflections from the Global South",
     authors: "Jamil, S., & de-Lima-Santos, M.F. (Eds.)",
     journal: "Taylor & Francis",
     year: 2027,
+    doi: "https://doi.org/10.4324/9781042042968",
+    description: "Partial open access",
   },
   {
     title: "Fact-Checking in the Global South – Volume 1",
     authors: "de-Lima-Santos, M.F., & Kooli, A. (Eds.)",
     journal: "Palgrave Macmillan",
     year: 2026,
+    doi: "https://link.springer.com/book/9783032075307",
   },
   {
     title: "Artificial Intelligence and the Future of News: Agency, Power, and Authority",
     authors: "Munoriyarwa, A., & de-Lima-Santos, M.F. (Eds.)",
     journal: "Taylor & Francis",
     year: 2026,
+    doi: "https://doi.org/10.4324/9781003795575",
   },
   {
     title: "Journalism, Data and Technology in Latin America",
