@@ -381,9 +381,8 @@ const books = [
     title: "Sustainable Journalism: Reflections from the Global South",
     authors: "Jamil, S., & de-Lima-Santos, M.F. (Eds.)",
     journal: "Taylor & Francis",
-    year: 2027,
+    year: 2026,
     doi: "https://doi.org/10.4324/9781042042968",
-    description: "Partial open access",
   },
   {
     title: "Fact-Checking in the Global South – Volume 1",
