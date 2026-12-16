@@ -6,7 +6,8 @@ import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Bio from "./pages/Bio";
 import Consulting from "./pages/Consulting";
-import Research from "./pages/Research";
+import Publications from "./pages/Publications";
+import Projects from "./pages/Projects";
 import Journalism from "./pages/Journalism";
 import Awards from "./pages/Awards";
 import MediaCoverage from "./pages/MediaCoverage";
@@ -19,7 +20,9 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/bio" component={Bio} />
       <Route path="/consulting" component={Consulting} />
-      <Route path="/research" component={Research} />
+      <Route path="/projects" component={Projects} />
+      <Route path="/publications" component={Publications} />
+      <Route path="/research" component={Publications} />
       <Route path="/journalism" component={Journalism} />
       <Route path="/awards" component={Awards} />
       <Route path="/media-coverage" component={MediaCoverage} />

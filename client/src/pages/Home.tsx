@@ -36,7 +36,7 @@ export default function Home() {
                 asChild 
                 className="bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white border-0 hover:opacity-90"
               >
-                <Link href="/research">
+                <Link href="/publications">
                   View Publications
                 </Link>
               </Button>
