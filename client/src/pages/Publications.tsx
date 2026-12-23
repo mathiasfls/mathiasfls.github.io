@@ -301,7 +301,8 @@ const journalArticles = [
     journal: "Journalism and Media",
     year: 2022,
     doi: "https://doi.org/10.3390/journalmedia3010002",
-    description: "Most viewed and most cited article in the journal",
+    scopusRank: "Q1",
+    badges: ["Most viewed and most cited article in the journal"],
   },
   {
     title: "Out-of-the-box versus in-house tools: how are they affecting data journalism in Australia?",

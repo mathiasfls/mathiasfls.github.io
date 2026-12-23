@@ -9,6 +9,7 @@ interface PublicationCardProps {
   year: number;
   doi?: string;
   scopusRank?: string;
+  badges?: string[];
   description?: string;
   editors?: string;
   pages?: string;
@@ -34,6 +35,7 @@ export default function PublicationCard({
   year,
   doi,
   scopusRank,
+  badges,
   description,
   editors,
   pages,
@@ -50,7 +52,14 @@ export default function PublicationCard({
               <span className="text-gray-500">• {year}</span>
               {pages && <span className="text-gray-500">• pp. {pages}</span>}
             </div>
-            {scopusRank && <Badge variant="secondary">{scopusRank}</Badge>}
+            {(scopusRank || (badges && badges.length > 0)) && (
+              <div className="flex gap-2 flex-wrap">
+                {scopusRank && <Badge variant="secondary">{scopusRank}</Badge>}
+                {badges?.map((badge) => (
+                  <Badge key={badge} variant="secondary">{badge}</Badge>
+                ))}
+              </div>
+            )}
             <p 
               className="text-sm text-gray-500"
               dangerouslySetInnerHTML={{ __html: formatAuthors(authors) }}
