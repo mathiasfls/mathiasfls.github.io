@@ -9,6 +9,7 @@ const mediaAppearances: MediaAppearance[] = [
     description: "Podcast interview on how artificial intelligence will further change journalism and the way we access information",
     url: "https://www.sbs.com.au/language/portuguese/pt/podcast-episode/como-a-inteligencia-artificial-vai-mudar-ainda-mais-o-jornalismo-e-a-maneira-como-acessamos-informacao/rweah2a02",
     language: "Portuguese",
+    linkLabel: "Listen here",
   },
   {
     title: "AI in Media",

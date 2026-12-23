@@ -9,6 +9,7 @@ export interface MediaAppearance {
   description?: string;
   url?: string;
   language?: string;
+  linkLabel?: string;
 }
 
 export default function AppearanceList({ items, linkLabel }: { items: MediaAppearance[]; linkLabel: string }) {
@@ -48,7 +49,7 @@ export default function AppearanceList({ items, linkLabel }: { items: MediaAppea
                     rel="noopener noreferrer"
                     className="flex items-center gap-1 text-primary hover:underline whitespace-nowrap"
                   >
-                    <span className="text-sm">{linkLabel}</span>
+                    <span className="text-sm">{item.linkLabel ?? linkLabel}</span>
                     <ExternalLink className="h-4 w-4" />
                   </a>
                 )}
