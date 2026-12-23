@@ -13,6 +13,7 @@ const links = [
   { href: "/publications", label: "Publications" },
   { href: "/journalism", label: "Journalism" },
   { href: "/awards", label: "Awards & Grants" },
+  { href: "/impact", label: "Impact" },
   { href: "/media-coverage", label: "Media Coverage" },
   { href: "/contact", label: "Contact" },
 ];

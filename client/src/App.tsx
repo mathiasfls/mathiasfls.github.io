@@ -10,6 +10,7 @@ import Publications from "./pages/Publications";
 import Projects from "./pages/Projects";
 import Journalism from "./pages/Journalism";
 import Awards from "./pages/Awards";
+import Impact from "./pages/Impact";
 import MediaCoverage from "./pages/MediaCoverage";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/not-found";
@@ -25,6 +26,7 @@ function Router() {
       <Route path="/research" component={Publications} />
       <Route path="/journalism" component={Journalism} />
       <Route path="/awards" component={Awards} />
+      <Route path="/impact" component={Impact} />
       <Route path="/media-coverage" component={MediaCoverage} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
