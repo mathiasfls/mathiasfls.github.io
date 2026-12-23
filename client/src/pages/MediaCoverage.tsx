@@ -29,10 +29,12 @@ const researchImpact: MediaAppearance[] = [
 
 const mediaAppearances: MediaAppearance[] = [
   {
-    title: "AI in Media",
-    outlet: "SBS Radio (Australia)",
+    title: "Como a inteligência artificial vai mudar ainda mais o jornalismo e a maneira como acessamos informação",
+    outlet: "SBS Radio Português (Australia)",
     date: "2026",
-    description: "Media interview on artificial intelligence in the media industry",
+    description: "Podcast interview on how artificial intelligence will further change journalism and the way we access information",
+    url: "https://www.sbs.com.au/language/portuguese/pt/podcast-episode/como-a-inteligencia-artificial-vai-mudar-ainda-mais-o-jornalismo-e-a-maneira-como-acessamos-informacao/rweah2a02",
+    language: "Portuguese",
   },
   {
     title: "AI in Media",
