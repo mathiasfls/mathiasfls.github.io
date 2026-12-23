@@ -11,6 +11,22 @@ interface MediaAppearance {
   language?: string;
 }
 
+const researchImpact: MediaAppearance[] = [
+  {
+    title: "STARS – Research Encounters: \"Giving AI a Body\" as an interactive AI installation",
+    outlet: "Dubai Future Week, Emirates Towers (Dubai, UAE)",
+    date: "2026",
+    description: "The article \"Giving AI a Body: Representations of Social Robots in Latin American Media\" was selected as one of 30 works for the international STARS – Research Encounters exhibition. The research was turned into an interactive AI-powered installation where visitors could explore the study and its findings by talking with a conversational AI agent.",
+  },
+  {
+    title: "Report launch and workshop: Generative AI in Southeast Asian Newsrooms",
+    outlet: "Untag Surabaya (Indonesia)",
+    date: "2026",
+    description: "Launched the report through a workshop on the responsible use of AI in journalism, bringing together Indonesian journalists to discuss newsroom adoption, professional practices, risks, and governance of generative AI.",
+    url: "https://doi.org/10.26190/unsworks/32841",
+  },
+];
+
 const mediaAppearances: MediaAppearance[] = [
   {
     title: "AI in Media",
@@ -104,6 +120,56 @@ const mediaAppearances: MediaAppearance[] = [
   }
 ];
 
+function AppearanceList({ items, linkLabel }: { items: MediaAppearance[]; linkLabel: string }) {
+  return (
+    <div className="space-y-6">
+      {items.map((item, index) => (
+        <motion.div
+          key={`${index}-${item.title}`}
+          initial={{ y: 20, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ delay: index * 0.1 }}
+        >
+          <Card className="hover:shadow-lg transition-shadow">
+            <CardContent className="pt-6">
+              <div className="flex items-start justify-between gap-4">
+                <div className="space-y-2 flex-1">
+                  <h3 className="text-xl font-semibold">{item.title}</h3>
+                  <div className="flex items-center gap-2 flex-wrap text-gray-500">
+                    <span>{item.outlet}</span>
+                    <span>•</span>
+                    <span>{item.date}</span>
+                    {item.language && (
+                      <>
+                        <span>•</span>
+                        <span>{item.language}</span>
+                      </>
+                    )}
+                  </div>
+                  {item.description && (
+                    <p className="text-gray-600">{item.description}</p>
+                  )}
+                </div>
+                {item.url && (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-1 text-primary hover:underline whitespace-nowrap"
+                  >
+                    <span className="text-sm">{linkLabel}</span>
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        </motion.div>
+      ))}
+    </div>
+  );
+}
+
 export default function MediaCoverage() {
   return (
     <div className="space-y-8">
@@ -112,53 +178,17 @@ export default function MediaCoverage() {
         animate={{ y: 0, opacity: 1 }}
       >
         <h1 className="text-4xl font-bold text-[#4F46E5] mb-4">Media Coverage</h1>
-        <p className="text-gray-600 mb-8">Notable mentions, interviews, and appearances in media outlets covering research, expertise, and contributions to the field.</p>
+        <p className="text-gray-600 mb-8">Research impact and public engagement, plus interviews and appearances in media outlets covering research, expertise, and contributions to the field.</p>
 
-        <div className="space-y-6">
-          {mediaAppearances.map((item, index) => (
-            <motion.div
-              key={index}
-              initial={{ y: 20, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: index * 0.1 }}
-            >
-              <Card className="hover:shadow-lg transition-shadow">
-                <CardContent className="pt-6">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="space-y-2 flex-1">
-                      <h3 className="text-xl font-semibold">{item.title}</h3>
-                      <div className="flex items-center gap-2 flex-wrap text-gray-500">
-                        <span>{item.outlet}</span>
-                        <span>•</span>
-                        <span>{item.date}</span>
-                        {item.language && (
-                          <>
-                            <span>•</span>
-                            <span>{item.language}</span>
-                          </>
-                        )}
-                      </div>
-                      {item.description && (
-                        <p className="text-gray-600">{item.description}</p>
-                      )}
-                    </div>
-                    {item.url && (
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center gap-1 text-primary hover:underline whitespace-nowrap"
-                      >
-                        <span className="text-sm">Read More</span>
-                        <ExternalLink className="h-4 w-4" />
-                      </a>
-                    )}
-                  </div>
-                </CardContent>
-              </Card>
-            </motion.div>
-          ))}
-        </div>
+        <section className="space-y-6 mb-12">
+          <h2 className="text-2xl font-semibold text-gray-900">Research Impact</h2>
+          <AppearanceList items={researchImpact} linkLabel="View Report" />
+        </section>
+
+        <section className="space-y-6">
+          <h2 className="text-2xl font-semibold text-gray-900">Media Appearances</h2>
+          <AppearanceList items={mediaAppearances} linkLabel="Read More" />
+        </section>
       </motion.div>
     </div>
   );
