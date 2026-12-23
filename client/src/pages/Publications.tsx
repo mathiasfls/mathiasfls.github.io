@@ -4,6 +4,13 @@ import PublicationCard from "@/components/PublicationCard";
 
 const journalArticles = [
   {
+    title: "The platform is the campaign: Meta's infrastructure as a disinformation tool in the Brazilian elections",
+    authors: "de-Lima-Santos, M.F.",
+    journal: "Political Communication Report, 34",
+    year: 2026,
+    doi: "https://nbn-resolving.org/urn:nbn:de:0168-ssoar-114451-2",
+  },
+  {
     title: "Global aid for media and democracy projects in the Global South: A systematic literature review",
     authors: "de-Lima-Santos, M.F., Lelo, T., Ong, J. C., & Ansarah, V.",
     journal: "International Communication Gazette",
@@ -294,6 +301,7 @@ const journalArticles = [
     journal: "Journalism and Media",
     year: 2022,
     doi: "https://doi.org/10.3390/journalmedia3010002",
+    description: "Most viewed and most cited article in the journal",
   },
   {
     title: "Out-of-the-box versus in-house tools: how are they affecting data journalism in Australia?",
@@ -596,6 +604,23 @@ const conferenceProceedings = [
   },
 ];
 
+const reports = [
+  {
+    title: "Generative AI in Southeast Asian newsrooms: Adoption, trust and governance in Indonesia, Malaysia, Thailand, the Philippines and Singapore",
+    authors: "de-Lima-Santos, M.F., Muthmainnah, A. N., & Amilia, D. L.",
+    journal: "University of New South Wales",
+    year: 2026,
+    doi: "https://doi.org/10.26190/unsworks/32841",
+  },
+  {
+    title: "Medios nativos digitales de Latinoamérica: un panel de expertos",
+    authors: "Salaverría, R., Harlow, S., & de-Lima-Santos, M.F.",
+    journal: "DigiDoc Reports, Universitat Pompeu Fabra",
+    year: 2022,
+    doi: "https://repositori.upf.edu/handle/10230/54035",
+  },
+];
+
 export default function Publications() {
   return (
     <div className="space-y-8">
@@ -604,7 +629,7 @@ export default function Publications() {
         animate={{ y: 0, opacity: 1 }}
       >
         <h1 className="text-4xl font-bold text-[#4F46E5] mb-4">Publications</h1>
-        <p className="text-gray-600 mb-8">Books, journal articles, book chapters, and conference proceedings on journalism, technology, and society.</p>
+        <p className="text-gray-600 mb-8">Books, journal articles, book chapters, conference proceedings, and reports on journalism, technology, and society.</p>
 
         <Tabs defaultValue="journal" className="space-y-8">
           <TabsList className="bg-gray-100 text-gray-600 flex-wrap h-auto">
@@ -612,6 +637,7 @@ export default function Publications() {
             <TabsTrigger value="books">Books</TabsTrigger>
             <TabsTrigger value="chapters">Book Chapters</TabsTrigger>
             <TabsTrigger value="proceedings">Proceedings</TabsTrigger>
+            <TabsTrigger value="reports">Reports</TabsTrigger>
           </TabsList>
 
           <TabsContent value="journal" className="space-y-6">
@@ -652,6 +678,18 @@ export default function Publications() {
 
           <TabsContent value="proceedings" className="space-y-6">
             {conferenceProceedings.map((pub) => (
+              <motion.div
+                key={pub.title}
+                initial={{ y: 20, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+              >
+                <PublicationCard {...pub} />
+              </motion.div>
+            ))}
+          </TabsContent>
+
+          <TabsContent value="reports" className="space-y-6">
+            {reports.map((pub) => (
               <motion.div
                 key={pub.title}
                 initial={{ y: 20, opacity: 0 }}

@@ -72,7 +72,7 @@ const awards = [
   {
     title: "World's Top 2% Scientists – Communication & Media Studies",
     organization: "Stanford University & Elsevier",
-    year: 2025,
+    year: 2026,
     description: "Listed among the world's top 2% most-cited scientists in Communication & Media Studies.",
     isAward: true,
   },

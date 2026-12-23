@@ -6,6 +6,14 @@ import { ExternalLink } from "lucide-react";
 
 const articles: { title: string; publication: string; date: string; description: string; link: string; image?: string }[] = [
   {
+    title: "Robôs sociais estão saindo dos laboratórios e entrando no nosso imaginário",
+    publication: "The Conversation Brasil",
+    date: "2026",
+    description: "How social robots are moving out of the lab and into the media imaginary (Portuguese edition).",
+    link: "https://theconversation.com/robos-sociais-estao-saindo-dos-laboratorios-e-entrando-no-nosso-imaginario-297600",
+    image: "https://images.theconversation.com/files/774321/original/file-20261009-50-6fzfz.jpg?ixlib=rb-4.1.1&rect=0%2C14%2C1201%2C600&q=45&auto=format&w=1356&h=668&fit=crop",
+  },
+  {
     title: "Los robots sociales están abandonando los laboratorios y entrando en nuestro imaginario",
     publication: "TELOS/The Conversation España",
     date: "2026",
